@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="bg" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FADA8A"/>
+      <stop offset="60%" stop-color="#E8B44C"/>
+      <stop offset="100%" stop-color="#C48A2A"/>
+    </radialGradient>
+    <radialGradient id="chip" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#6B3A1F"/>
+      <stop offset="100%" stop-color="#3E1E0E"/>
+    </radialGradient>
+  </defs>
+  <!-- Shadow -->
+  <ellipse cx="66" cy="120" rx="42" ry="6" fill="#00000018"/>
+  <!-- Cookie body -->
+  <circle cx="64" cy="62" r="54" fill="url(#bg)"/>
+  <!-- Edge texture -->
+  <circle cx="64" cy="62" r="54" fill="none" stroke="#B87D2A" stroke-width="2.5" stroke-dasharray="6 3"/>
+  <circle cx="64" cy="62" r="50" fill="none" stroke="#D4A04020" stroke-width="1"/>
+  <!-- Bite mark -->
+  <circle cx="106" cy="26" r="20" fill="#f7f8fa"/>
+  <!-- Chocolate chips -->
+  <ellipse cx="38" cy="40" rx="7.5" ry="7" fill="url(#chip)"/>
+  <ellipse cx="68" cy="34" rx="6" ry="5.5" fill="url(#chip)" transform="rotate(-15 68 34)"/>
+  <ellipse cx="52" cy="64" rx="8" ry="7.5" fill="url(#chip)"/>
+  <ellipse cx="82" cy="56" rx="5.5" ry="5" fill="url(#chip)" transform="rotate(10 82 56)"/>
+  <ellipse cx="36" cy="80" rx="6.5" ry="6" fill="url(#chip)" transform="rotate(-8 36 80)"/>
+  <ellipse cx="68" cy="86" rx="7" ry="6.5" fill="url(#chip)"/>
+  <ellipse cx="92" cy="78" rx="5" ry="4.5" fill="url(#chip)" transform="rotate(12 92 78)"/>
+  <!-- Chip highlights -->
+  <circle cx="36" cy="38" r="2" fill="#FFFFFF20"/>
+  <circle cx="50" cy="62" r="2.5" fill="#FFFFFF20"/>
+  <circle cx="66" cy="84" r="2" fill="#FFFFFF20"/>
+  <!-- Surface crumbs -->
+  <circle cx="22" cy="58" r="2.5" fill="#C98430" opacity="0.35"/>
+  <circle cx="48" cy="96" r="2" fill="#C98430" opacity="0.3"/>
+  <circle cx="100" cy="90" r="1.8" fill="#C98430" opacity="0.25"/>
+  <circle cx="78" cy="104" r="1.5" fill="#C98430" opacity="0.2"/>
+</svg>
